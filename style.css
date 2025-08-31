@@ -1,0 +1,58 @@
+.personal, .friend {
+    display: flex;
+    align-items: center;
+    border: 2px solid #222;
+
+
+}
+.personal img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    margin-left: 10px;
+}
+.personal h2 {
+    align-items: flex-start;
+    font-size: 34px;
+    margin-top: 0px;
+    margin-left: 20px;
+}
+.personal p {
+    font-size: 18px;
+    margin-left: 20px;    
+    margin-top: 20px;
+}
+
+.personal nav {
+    
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    margin-left: 0px;
+    margin-top: -190px;
+}
+
+.friend img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    margin-left: 10px;
+}
+.friend h2 {
+    align-items: flex-start;
+    font-size: 34px;
+    margin-top: 0px;
+    margin-left: 20px;
+}
+.friend p {
+    font-size: 18px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.friend nav {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    margin-left: 0px;
+    margin-top: -190px;
+}
